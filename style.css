@@ -17,8 +17,8 @@
     --color-link-hover: #1e293b;
     
     /* Typography */
-    --font-heading: 'Lora', Georgia, serif;
-    --font-body: 'Lora', Georgia, serif;
+    --font-heading: 'Source Sans 3', 'Source Sans Pro', sans-serif;
+    --font-body: 'Source Sans 3', 'Source Sans Pro', sans-serif;
     
     /* Spacing */
     --spacing-xs: 0.5rem;
@@ -125,24 +125,6 @@ body {
     color: var(--color-primary);
     margin-bottom: var(--spacing-xs);
     letter-spacing: -0.02em;
-}
-
-.title {
-    font-size: 1.125rem;
-    font-weight: 500;
-    color: var(--color-text);
-    margin-bottom: var(--spacing-sm);
-}
-
-.title .at-symbol {
-    color: var(--color-accent);
-    font-weight: 400;
-    margin: 0 0.15em;
-}
-
-.title .affiliation {
-    font-weight: 500;
-    color: var(--color-accent);
 }
 
 .bio-text {
