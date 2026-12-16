@@ -176,6 +176,11 @@ body {
     height: 20px;
 }
 
+.social-icon-text {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
 /* ============================================
    PUBLICATIONS SECTION
    ============================================ */
