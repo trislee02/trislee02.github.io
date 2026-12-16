@@ -198,6 +198,19 @@ body {
     border-bottom: 2px solid var(--color-border);
 }
 
+/* Research group heading */
+.group-title {
+    font-family: var(--font-body);
+    font-size: 1.1875rem;
+    font-weight: 600;
+    color: var(--color-accent);
+    margin-bottom: var(--spacing-sm);
+}
+
+.publication-card + .group-title {
+    margin-top: var(--spacing-lg);
+}
+
 /* Publication Card */
 .publication-card {
     background: var(--color-bg-card);
